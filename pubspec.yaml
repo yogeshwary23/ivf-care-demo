@@ -1,0 +1,21 @@
+name: ivf_care
+description: "IVF CARE – Fertility & Embryology Management ERP. Premium DUMMY DEMO with fictional data only – not for clinical use."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Local persistence: localStorage on Web, SharedPreferences on Android.
+  shared_preferences: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
